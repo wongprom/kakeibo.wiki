@@ -50,7 +50,7 @@ chore(ci): add dotnet-format check
 ```bash
 git switch main
 git pull --rebase           # bring local main up to date with origin/main
-
+````
 #### 1 · Create the branch and push your work
 ```bash
 git switch -c feature/budget-crud
